@@ -1,0 +1,45 @@
+schema_version = "1.4"
+artifacts = ["/app/dispatch/engine.py"]
+
+[task]
+name = "afterquery/preemptive-slot-scheduler"
+version = "3.0.0"
+description = "Repair a shift-planning optimizer with precedence, preemptive family setups, machine eligibility and overlapping energy limits."
+authors = [{ name = "Yasharth Singh", email = "yasharthsingh1777@gmail.com" }]
+keywords = ["exact-scheduling", "operations-research", "energy-constraints", "preemption", "dynamic-programming"]
+
+[metadata]
+author_name = "Yasharth Singh"
+author_email = "yasharthsingh1777@gmail.com"
+author_organization = "LifeCare Alliance"
+author_profile = "https://www.linkedin.com/in/singhyasharth"
+conflicts_of_interest = "None"
+domain = "mathematical-sciences"
+field = "operations-research"
+subfield = "Energy-aware parallel machine shift optimization with precedence and setup"
+category = "Science"
+subcategory = "Operations Research & Optimization"
+tags = ["exact-scheduling", "operations-research", "energy-constraints", "preemption", "dynamic-programming"]
+expert_time_estimate_hours = 12
+relevant_experience = "Experience implementing and verifying discrete-event production schedulers with family setup state and machine-eligibility constraints, extended here to exact integer optimization and energy-aware shift planning."
+difficulty_explanation = "The data are deterministic synthetic, generated from recorded seeds to resemble short shifts in heterogeneous manufacturing cells; they are not actual plant measurements. A correct optimizer must make nonlocal choices across machine setup memory, precedence release, job preemption, planned availability and rolling electricity caps, and then resolve exact lexicographic ties. The greedy starter solves the simple public example but misses the full-horizon optimum on 19 of 20 sealed cases. In realistic production engineering, an operations-research engineer or industrial scheduler would build and audit this kind of constrained shift model. Work involves deriving a compact state or valid optimization formulation, debugging interactions and proving optimality, not transcribing a supplied ranking key. The nine-slot cases deliberately bound the search so correctness is measurable independently. The time estimate covers deriving the model, implementing exact search and validating constraint coupling; hosted agent difficulty has not been measured."
+solution_explanation = "The reference conducts exact dynamic optimization over the finite horizon, retaining unfinished work, machine setup memory and the previous window of energy use. It accounts for prerequisite completion only at slot boundaries, applies simultaneous assignments, and accumulates tardiness, setup and energy components without conflating their priorities. It then selects the canonical flattened schedule among the optimum ties. A separate forward layer method computes the sealed independent optimum and rejects any authoring disagreement."
+verification_explanation = "Twenty seeded synthetic scenarios and canonical output files are baked exclusively into the separate offline verifier. The goldens come from authoring/provenance/independent_oracle.py, a forward state-layer method independent of the backward memoized reference solver; its seeds and state counts are documented in case_manifest.json. The verifier runs the submitted file as UID 10001, independently replays every slot to check setup memory, prerequisites, power windows, eligibility and complete processing, then compares the exact canonical output. All twenty must succeed for reward 1, otherwise reward 0. A three-run local reproduction and five distinct anti-cheat attempts must be recorded before release; hosted 0/3 and 8-run scores cannot be predicted."
+
+[verifier]
+timeout_sec = 1800.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+
+[agent]
+timeout_sec = 14400.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 3600.0
+cpus = 2
+memory_mb = 4096
+storage_mb = 10240
+gpus = 0

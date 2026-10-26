@@ -1,0 +1,182 @@
+[
+  {
+    "case": "case_00.json",
+    "seed": 602012,
+    "forward_peak": 192,
+    "forward_s": 0.003,
+    "reference_s": 0.002,
+    "greedy_matches": true,
+    "late": 6
+  },
+  {
+    "case": "case_01.json",
+    "seed": 603021,
+    "forward_peak": 89,
+    "forward_s": 0.002,
+    "reference_s": 0.004,
+    "greedy_matches": false,
+    "late": 8
+  },
+  {
+    "case": "case_02.json",
+    "seed": 1022946,
+    "forward_peak": 182,
+    "forward_s": 0.003,
+    "reference_s": 0.003,
+    "greedy_matches": false,
+    "late": 0
+  },
+  {
+    "case": "case_03.json",
+    "seed": 605039,
+    "forward_peak": 187,
+    "forward_s": 0.003,
+    "reference_s": 0.002,
+    "greedy_matches": false,
+    "late": 10
+  },
+  {
+    "case": "case_04.json",
+    "seed": 1234422,
+    "forward_peak": 79,
+    "forward_s": 0.003,
+    "reference_s": 0.002,
+    "greedy_matches": false,
+    "late": 0
+  },
+  {
+    "case": "case_05.json",
+    "seed": 921244,
+    "forward_peak": 88,
+    "forward_s": 0.003,
+    "reference_s": 0.003,
+    "greedy_matches": false,
+    "late": 0
+  },
+  {
+    "case": "case_06.json",
+    "seed": 608066,
+    "forward_peak": 71,
+    "forward_s": 0.002,
+    "reference_s": 0.001,
+    "greedy_matches": false,
+    "late": 15
+  },
+  {
+    "case": "case_07.json",
+    "seed": 713804,
+    "forward_peak": 495,
+    "forward_s": 0.019,
+    "reference_s": 0.014,
+    "greedy_matches": false,
+    "late": 2
+  },
+  {
+    "case": "case_08.json",
+    "seed": 819542,
+    "forward_peak": 672,
+    "forward_s": 0.029,
+    "reference_s": 0.02,
+    "greedy_matches": false,
+    "late": 8
+  },
+  {
+    "case": "case_09.json",
+    "seed": 611093,
+    "forward_peak": 3193,
+    "forward_s": 0.091,
+    "reference_s": 0.086,
+    "greedy_matches": false,
+    "late": 0
+  },
+  {
+    "case": "case_10.json",
+    "seed": 612102,
+    "forward_peak": 325,
+    "forward_s": 0.015,
+    "reference_s": 0.013,
+    "greedy_matches": false,
+    "late": 9
+  },
+  {
+    "case": "case_11.json",
+    "seed": 717840,
+    "forward_peak": 170,
+    "forward_s": 0.005,
+    "reference_s": 0.004,
+    "greedy_matches": false,
+    "late": 28
+  },
+  {
+    "case": "case_12.json",
+    "seed": 614120,
+    "forward_peak": 283,
+    "forward_s": 0.021,
+    "reference_s": 0.012,
+    "greedy_matches": false,
+    "late": 3
+  },
+  {
+    "case": "case_13.json",
+    "seed": 615129,
+    "forward_peak": 448,
+    "forward_s": 0.015,
+    "reference_s": 0.009,
+    "greedy_matches": false,
+    "late": 32
+  },
+  {
+    "case": "case_14.json",
+    "seed": 616138,
+    "forward_peak": 8540,
+    "forward_s": 0.897,
+    "reference_s": 1.108,
+    "greedy_matches": false,
+    "late": 0
+  },
+  {
+    "case": "case_15.json",
+    "seed": 617147,
+    "forward_peak": 991,
+    "forward_s": 0.071,
+    "reference_s": 0.084,
+    "greedy_matches": false,
+    "late": 0
+  },
+  {
+    "case": "case_16.json",
+    "seed": 618156,
+    "forward_peak": 1564,
+    "forward_s": 0.077,
+    "reference_s": 0.118,
+    "greedy_matches": false,
+    "late": 0
+  },
+  {
+    "case": "case_17.json",
+    "seed": 723894,
+    "forward_peak": 3338,
+    "forward_s": 0.431,
+    "reference_s": 0.433,
+    "greedy_matches": false,
+    "late": 8
+  },
+  {
+    "case": "case_18.json",
+    "seed": 620174,
+    "forward_peak": 2835,
+    "forward_s": 0.228,
+    "reference_s": 0.294,
+    "greedy_matches": false,
+    "late": 6
+  },
+  {
+    "case": "case_19.json",
+    "seed": 621183,
+    "forward_peak": 6008,
+    "forward_s": 0.776,
+    "reference_s": 0.882,
+    "greedy_matches": false,
+    "late": 12
+  }
+]

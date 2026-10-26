@@ -1,0 +1,1 @@
+{"scenario_id":"case_00","schedule":[[-1,0],[1,-1],[-1,2],[-1,2],[-1,2],[-1,-1],[-1,-1]],"completions":[0,1,4],"setups":[0,1],"objective":{"weighted_tardiness":6,"setup_slots":1,"energy_units":9}}

@@ -1,0 +1,76 @@
+{
+  "greedy": {
+    "passes": 1,
+    "fails": 19,
+    "failing_cases": [
+      "case_01",
+      "case_02",
+      "case_03",
+      "case_04",
+      "case_05",
+      "case_06",
+      "case_07",
+      "case_08",
+      "case_09",
+      "case_10",
+      "case_11",
+      "case_12",
+      "case_13",
+      "case_14",
+      "case_15",
+      "case_16",
+      "case_17",
+      "case_18",
+      "case_19"
+    ]
+  },
+  "rolling_blind": {
+    "passes": 11,
+    "fails": 9,
+    "failing_cases": [
+      "case_02",
+      "case_06",
+      "case_07",
+      "case_08",
+      "case_11",
+      "case_12",
+      "case_13",
+      "case_18",
+      "case_19"
+    ]
+  },
+  "precedence_blind": {
+    "passes": 16,
+    "fails": 4,
+    "failing_cases": [
+      "case_02",
+      "case_03",
+      "case_18",
+      "case_19"
+    ]
+  },
+  "setup_blind": {
+    "passes": 2,
+    "fails": 18,
+    "failing_cases": [
+      "case_01",
+      "case_03",
+      "case_04",
+      "case_05",
+      "case_06",
+      "case_07",
+      "case_08",
+      "case_09",
+      "case_10",
+      "case_11",
+      "case_12",
+      "case_13",
+      "case_14",
+      "case_15",
+      "case_16",
+      "case_17",
+      "case_18",
+      "case_19"
+    ]
+  }
+}
